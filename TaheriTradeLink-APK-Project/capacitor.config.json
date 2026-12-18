@@ -1,0 +1,13 @@
+{
+  "appId": "com.taheritradelink.billing",
+  "appName": "Taheri Billing",
+  "webDir": "www",
+  "server": {
+    "url": "https://taheri-billing-app.netlify.app",
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
