@@ -29,6 +29,9 @@ jobs:
       - name: Create the Android project
         run: npx cap add android
 
+      - name: Add the phone share, save and print features
+        run: cp MainActivity.java android/app/src/main/java/com/taheritradelink/billing/MainActivity.java
+
       - name: Make the app icon and start screen
         run: npx capacitor-assets generate --android --iconBackgroundColor '#1B2A4A' --iconBackgroundColorDark '#1B2A4A' --splashBackgroundColor '#1B2A4A' --splashBackgroundColorDark '#1B2A4A'
 
